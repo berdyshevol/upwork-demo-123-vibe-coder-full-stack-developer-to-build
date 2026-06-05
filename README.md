@@ -1,5 +1,10 @@
 # AI Meeting Notes Summarizer
 
+## Live demo
+
+https://upwork-demo-123-vibe-coder-full-sta.vercel.app
+
+
 A clean, modern SaaS MVP slice: **magic-link auth → private dashboard → AI summarization → persisted history**, built with Next.js (App Router) and the Vercel AI SDK.
 
 Paste raw meeting notes, get back a concise summary plus concrete action items, and keep every recap in your own private list.
